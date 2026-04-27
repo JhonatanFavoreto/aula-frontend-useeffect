@@ -1,0 +1,25 @@
+.container {
+    padding: 18px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.input {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    width: 100%;
+    background: white;
+    transition:
+        border-color 150ms,
+        box-shadow 150ms;
+}
+
+.input:focus {
+    border-color: var(--accent-border);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    outline: none;
+}
